@@ -35,3 +35,6 @@ laravel dev
 ```
 ***
 ### blog
+
+https://zenn.dev/knaka0209/scraps/b985ec7345162e
+
