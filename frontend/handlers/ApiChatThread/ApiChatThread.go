@@ -270,7 +270,8 @@ func Delete(r *web.Request) *web.Response {
     sql_insert := fmt.Sprintf(`DELETE FROM thread WHERE id =%d`,
     req.Id)
     fmt.Printf("sql_insert=%s\n", sql_insert)
-    bodyStr := fmt.Sprintf(`{"table": "thread", "sql":"%s"}`, sql_insert)
+    //bodyStr := fmt.Sprintf(`{"table": "thread", "sql":"%s"}`, sql_insert)
+    bodyStr := fmt.Sprintf(`{"action_name":"update", "table": "thread", "sql":"%s"}`, sql_insert)
     fmt.Printf("bodyStr=%s\n", bodyStr)
     var cfg = Config{
         URL: apiPath,
