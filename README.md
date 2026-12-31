@@ -1,4 +1,4 @@
-﻿# task_app_laravel_go
+﻿# task_app_laravel_go_2
 
  Version: 0.9.1
 
@@ -31,15 +31,7 @@ C++ API + Laravel Go , Task App example
 
 
 ***
-* .env
-
-* DATABASE_URL set
-
-```
-DATABASE_URL=postgres://root:admin@localhost:5432/mydb
-```
-
-***
 ### blog
 
+https://zenn.dev/knaka0209/scraps/b985ec7345162e
 
